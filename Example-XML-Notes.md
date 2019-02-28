@@ -1,6 +1,6 @@
 In the example, this is the XML structure to be parsed
 
-<notelist>
+`<notelist>
 	<note time="16:15">
 		<to>Tove</to>
 		<from>Jani</from>
@@ -13,4 +13,4 @@ In the example, this is the XML structure to be parsed
 		<heading>Tip</heading>
 		<body>Promotion today in the bookstore</body>
 	</note>
-<notelist>
+<notelist>`
